@@ -47,7 +47,7 @@
     "async-exit-hook": "^2.0.1",
     "bluebird-lst": "^1.0.9",
     "chromium-pickle-js": "^0.2.0",
-    "builder-util-runtime": "8.5.0",
+    "builder-util-runtime": "9.7.0",
     "builder-util": "22.2.0",
     "electron-publish": "22.2.0",
     "fs-extra": "^8.1.0",
